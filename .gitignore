@@ -1,0 +1,5 @@
+build
+.zed
+.cache
+.clang*
+target/utils
